@@ -1,0 +1,9 @@
+ 1:
+Nessa consulta eu selecionei os clientes que fizeram pedidos acima de R$100.
+Usei um JOIN entre as tabelas clientes e pedidos, filtrando com WHERE p.total > 100.
+Depois organizei os resultados em ordem alfabética pelo nome do cliente.
+
+ 2:
+qui eu contei quantos pedidos cada cliente fez.
+Usei o COUNT(p.id) pra contar e o GROUP BY c.nome pra agrupar os resultados por cliente.
+Assim dá pra ver o total de pedidos de cada um.

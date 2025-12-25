@@ -1,0 +1,9 @@
+O módulo json foi importado para permitir a leitura e manipulação de arquivos JSON.
+Em seguida, o arquivo de entrada (teste_instar.json) foi aberto, e o código leu todas as informações contidas nele.
+
+Depois, realizei o processamento dos dados, que é a parte mais importante do script.
+Nessa etapa, o programa filtra informações, modifica nomes de campos, remove valores desnecessários e organiza os dados de forma mais clara.
+
+Por fim, o código cria o arquivo resultado.json, onde são salvos os dados já processados.
+Quando tudo termina, o programa exibe no terminal a mensagem:
+"Arquivo 'resultado.json' gerado com sucesso."
